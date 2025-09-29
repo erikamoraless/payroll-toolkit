@@ -28,3 +28,20 @@ function calculateOvertimePay(rate, hours){
 function calculateTaxes(grossPay){
     return grossPay * 0.15;
 }
+
+//step 6
+function processPayroll(employee){
+    const basePay = calculateBasePay(employee.hourlyRate, employee.hoursWorked);
+    const overtimePay = calculatedOvertimePay(employee.hourlyRate, employee.hoursWorked);
+    const grossPay = basePay + overtimePay;
+    const taxes = calculatedTaxes(grossPay);
+    const netPay = grossPay - taxes;
+
+    return{
+        name: employee.name,
+        basePay: basePay, 
+        overtimePay: overtimePay,
+        grossPay: grossPay,
+        netPay: netPay,
+    };
+}
