@@ -45,3 +45,10 @@ function processPayroll(employee){
         netPay: netPay,
     };
 }
+
+//step 7
+employees.forEach((emp) => {
+    const payroll = processPayroll(emp);
+    console.log(payroll);
+}
+);
