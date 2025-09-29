@@ -10,3 +10,10 @@ const employees = [
 ];
 
 const money = (num) => `$${num.toFixed(2)}`;
+
+
+//Step 3
+function calculateBasePay(rate,hours){
+    const baseHours = Math.min(hours, 40);
+    return baseHours * rate;
+}
