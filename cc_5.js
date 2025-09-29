@@ -17,3 +17,9 @@ function calculateBasePay(rate,hours){
     const baseHours = Math.min(hours, 40);
     return baseHours * rate;
 }
+
+//step 4
+function calculateOvertimePay(rate, hours){
+    const overtimeHours = Math.max(0, hours -40);
+    return overtimeHours * rate * 1.5;
+}
